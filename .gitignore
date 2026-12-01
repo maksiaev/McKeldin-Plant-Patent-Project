@@ -1,4 +1,5 @@
 api.txt
 metadata_needed.txt
+metadata_needed.csv
 *.pdf
 .env
