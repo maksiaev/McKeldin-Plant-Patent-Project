@@ -1,0 +1,6 @@
+,patent_number,patent_name,grant_date,inventor_name,inventor_city,inventor_region,inventor_country,uspc_classification,download_urls
+17668127,PP34879,PECAN TREE NAMED 'ZUNI',2023-01-03,LARRY J. GRAUKE,COLLEGE STATION,TX,UNITED STATES,PLT/153,https://api.uspto.gov/api/v1/download/applications/17668127/09323b67845c2647/files/17668127_0001000_20220519_1.pdf
+17974838,PP35363,Rudbeckia Plant Named 'BullRudihir 118',2023-08-29,Hartwig Bull,Gönnebek,,GERMANY,PLT/474,https://api.uspto.gov/api/v1/download/applications/17974838/b68d9eee-677b-47c6-bd26-94d2ffd45b40/files/17974838_05112023_001.pdf
+17871797,PP34915,STRAWBERRY PLANT NAMED 'PE-11.2171',2023-01-17,Stephen M. Ackerman,Salinas,CA,UNITED STATES,PLT/209,https://api.uspto.gov/api/v1/download/applications/17871797/cac5ac0e-9e6c-4421-b944-efe91a74170c/files/018767_0435_FIGURES.pdf
+17545700,PP34671,PHILODENDRON PLANT NAMED 'PPIPHFB014',2022-10-18,RENE P. A. van der AREND,NAALDWIJK,,NETHERLANDS,PLT/381,https://api.uspto.gov/api/v1/download/applications/17545700/222a632b-ac2a-4e5e-8da6-cd329854b01c/files/17545700.pdf
+18099680,PP35281,Lantana Plant Named 'Baloomwite',2023-07-25,Scott C. Trees,Arroyo Grande,CA,UNITED STATES,PLT/227,https://api.uspto.gov/api/v1/download/applications/18099680/6fe086fe-fb86-41ac-b432-49fa04b722e6/files/18099680_03302023_001.pdf
